@@ -43,3 +43,4 @@ First, I uploaded the locked PDF file to the Networkwalks Hash Calculator, which
 After the tool successfully identified the password, I used it to unlock the PDF file and confirm that the exercise was successful.
 
 Key Learning: I gained practical experience in PDF password recovery, hash generation, and password-cracking techniques while understanding the importance of using strong passwords to protect sensitive files.
+end
